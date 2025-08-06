@@ -1,0 +1,19 @@
+//Ravelo, Raphael Luther L.
+//BSIT - 304
+//Activity#3
+void main () {
+  int num1 = 20; //declaration of num1
+  int num2 = 10; //declaration of num2
+ 
+  //computation 
+  int sum = num1 + num2;
+  int diff = num1 - num2;
+  int prod = num1 * num2;
+  double quo = num1 / num2; //decimal = double
+  
+  //result output 
+  print ("$num1 + $num2 = $sum");
+  print ("$num1 - $num2 = $diff");
+  print ("$num1 * $num2 = $prod");
+  print ("$num1 / $num2 = $quo");
+}
